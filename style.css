@@ -1,0 +1,213 @@
+/* 1. Base Variables: Warm Studio (Day Mode) */
+body.dark-theme  {
+  --bg-color: #FDFBF7;        /* Creamy Warm White */
+  --card-bg: #F5F0E6;         /* Soft Sand Cards */
+  --heading-color: #2A2421;   /* Deep Espresso Text */
+  --body-color: #5C534E;      /* Soft Walnut Paragraphs */
+  --btn-bg: #C96F53;          /* Terracotta Action Buttons */
+  --btn-text: #FFFFFF;        /* Pure White Button Text */
+  --accent-tag: #76897A;      /* Sage Green Skill Tags */
+   --transition-speed: 0.3s;  /*  Smooth color transition speed */
+}
+
+/* 2. Color Overrides: Earthy Forest (Night Mode) */
+:root {
+  --bg-color: #1C231F;        /* Deep Olive Green */
+  --card-bg: #28322C;         /* Muted Forest Slate Cards */
+  --heading-color: #F4F6F0;   /* Soft Linen Headings */
+  --body-color: #A3B19B;      /* Pale Sage Paragraphs */
+  --btn-bg: #D99B26;          /* Warm Ochre Yellow Buttons */
+  --btn-text: #121212;        /* Deep Charcoal Button Text */
+  --accent-tag: #D48C70;      /* Soft Copper Accents */
+  --border:  #D99B26;
+  --transition-speed: 0.3s;   /*Smooth color transition speed*/
+}
+
+/* Simple Button Layout Styles */
+/* .toggle-btn { */
+.btn{
+  background: var(--card-bg);
+  border: 1px solid var(--body-color);
+  cursor: pointer;
+  padding: 8px 12px;
+  border-radius: 20px;
+  /* transition: background var(--transition-speed); */
+}
+
+/* Hide moon in light theme, hide sun in dark theme */
+body.dark-theme .icon-sun { display: none; }
+body:not(.dark-theme) .icon-moon { display: none; }
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/* 3. Global Styles Integration */
+body {
+    margin: 0 30px;
+  background-color: var(--bg-color);
+  color: var(--body-color);
+  transition: background-color var(--transition-speed), color var(--transition-speed);
+}
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-betweenx;
+    align-items: center;
+    padding: 25px 30px;
+    background: var(--bg-color);
+    border-bottom: 1px solid var(--border);
+    transition: all 0.3s ease;
+
+    backdrop-filter: blur(12px);  /* Blurs the content behind the navbar */
+    border-bottom: 1px solid rgba(212, 140, 112, 0.1); /* Subtle bottom divider line */
+    background-color: rgba(28, 35, 31, 0.6); /* Semi-transparent color matching the body background */
+}
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.toggle-btn{
+    padding: 5px 10px;
+
+}
+.logo{
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--border);
+    transition: transform 0.3s ease;
+}
+.logo:hover {
+    transform: scale(1.05);
+}
+.nav-links{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+}
+.nav-links a{
+    color: var(--body-color);
+    font-size: 16px;
+    font-weight: 500;
+    position: relative;
+    transition: color 0.3s ease;
+}
+.nav-links a:hover{
+    color: var(--border);   
+}
+a{
+    text-decoration: none;
+}
+/* hero */
+.hero{
+    min-height: 100vh;
+    display: flex;
+    padding-top: 6rem;
+    align-items: center;
+    position:relative;
+    overflow: hidden;
+}
+.hero-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+}
+.description{
+    margin-bottom: 6rem; 
+    font-size: 20px;
+    font-weight: 600px;
+}
+.btn{
+    cursor: pointer;
+    font-weight: 600;
+    padding: 15px 30px;
+    font-size: 16px;
+    align-items:center;
+    /* transition: all 0.3s ease;
+    transform: translateY(-3px); */
+}
+.hero-stats{
+    display: flex;
+    gap: 40px;
+}
+.stats{
+    display: flex;
+    flex-direction: column;
+}
+.number{
+    color: var(--border);
+    font-weight: 700;
+    font-size: 30px;
+}
+/* about */
+.about{
+    min-height: 100vh;
+}
+/* projects */
+.project{
+    min-height: 100vh;
+}
+.projects-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);  /* two equall colums */
+    gap: 20px;  /* spacing btwn containers */
+    padding: 20px;
+}
+.card{
+    display: flex;
+    flex-direction: column;  /* stack imgs and text vertically */
+    overflow: hidden;  /* keeps img corners rounded */
+    border: 1px solid;
+    border-radius: 10px;
+    background-color: var(--card-bg)
+}
+.card img{
+    width: 100%;
+    height: 200px; 
+    object-fit: cover;  /* prevents img distoration */
+} 
+.project-description{
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;  /* Makes all cards equal height if text lengths differ */
+}
+.project-title{
+    margin: 0 0 10px 0;
+    color: var(--heading-color);
+}
+.card a{
+    text-decoration: nome;
+    font-weight: bold;
+}
+.btn{
+    border: 2px solid;
+    border-radius: 15px;
+    padding: 7px 14px; 
+    background-color: var(--btn-bg);
+    color: var(--btn-text)
+}
+.project-tag span{
+    padding: 5px 10px;
+    margin: 30px 5px;
+    /* border: 2px solid; */
+    border-radius: 10px;
+    color: var(--accent-tag);
+}
+/* contact */
+.contact{
+    min-height: 100vh;
+}
+/* .container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+} */

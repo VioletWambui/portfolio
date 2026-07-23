@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <!-- navigation -->
-    <nav class="navbar">
+    <nav>
         <div class="nav-container">
-            <div class="logo">Violet<span class="wambui">Wambui</span></div>
+            <div class="logo">Violet Wambui</div>
             <ul class="nav-links">
                 <li><a href="index.html">Home</a></li>
                 <li><a href="about.html">About</a></li>
@@ -19,6 +20,10 @@
                 <li><a href="contact.html">Contact</a></li>
             </ul>
         </div>
+        <button id="theme-toggle" class="toggle-btn" aria-label="Toggle Theme">
+            <span class="icon-sun">☀️</span>
+            <span class="icon-moon">🌙</span>
+        </button>
     </nav>
 
     <!-- hero section -->
@@ -190,7 +195,7 @@
 
             <div class="projects-container">
                 <!-- project item -->
-                <div class="project-item">
+                <div class="card">
                     <img src="images/project1.png" alt="Project 1" class="project-image">
                     <h3 class="project-title">Project One</h3>
                     <p class="project-description">
@@ -205,7 +210,7 @@
                 </div>
 
                 <!-- project item -->
-                <div class="project-item">
+                <div class="card">
                     <img src="images/project2.png" alt="Project 2" class="project-image">
                     <h3 class="project-title">Project Two</h3>
                     <p class="project-description">
@@ -220,7 +225,7 @@
                 </div>
 
                 <!-- project item -->
-                <div class="project-item">
+                <div class="card">
                     <img src="images/project3.png" alt="Project 3" class="project-image">
                     <h3 class="project-title">Project Three</h3>
                     <p class="project-description">
@@ -235,7 +240,7 @@
                 </div>
 
                 <!-- project item -->
-                <div class="project-item">
+                <div class="card">
                     <img src="images/project4.png" alt="Project 4" class="project-image">
                     <h3 class="project-title">Project Four</h3>
                     <p class="project-description">
@@ -299,6 +304,6 @@
         </div>
     </footer>
 
-    <script scr="style.js"></script>
+    <script scr="script.js"></script>
 </body>
 </html>
