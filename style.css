@@ -230,7 +230,7 @@ span{
 }
 .no-three{
     min-height: 100vh;
-    background-color: rgb(52, 53, 53);
+    background-color: #111827;
     color:antiquewhite;
     padding: 20px 60px;
     width: 100%;
@@ -241,7 +241,7 @@ span{
     letter-spacing: 2px;
     font-size: 1.8rem;
     border-bottom: 1px solid rgba(250, 235, 215, 0.5);
-    margin: 30px;
+    margin: 30px 0;
     padding-bottom: 8px;
 }
 /* .card-container{
@@ -253,10 +253,11 @@ span{
 .card-container{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
+    gap: 2.5rem;
     /* margin: 0 auto; */
 }
 .cards{
+    font-family: Georgia, "Times New Roman", serif;
     width: 100%; 
     height: 530px;
     border-radius: 18px;
@@ -293,21 +294,18 @@ span{
     transform: scale(1.02);
 }
 .cards h3{
-    font-family: 'Times New Roman', Times, serif;
     letter-spacing: 2px;
     font-size: 25px;
     text-transform: uppercase;
     padding-left: 1.1rem;
 }
 .cards p{
-    font-family: 'Times New Roman', Times, serif;
     line-height: 1.5;
     letter-spacing: 1px;
-    color: rgba(250, 235, 215, 0.8);
+    color: rgba(240, 248, 255, 0.800);
     padding-left: 1.1rem;
 }
 .projects-btn{
-    font-family: Georgia, "Times New Roman", serif;
     letter-spacing: 2px;
     text-transform: uppercase;
     font-weight: bold;
@@ -322,7 +320,81 @@ span{
         box-shadow 0.3s ease;
 }
 .projects-btn:hover{
-    box-shadow: 0 10px 25px rgba(250, 235, 215, 0.344);
-    background-color: antiquewhite;
+    box-shadow: 0 10px 25px rgba(155, 201, 238, 0.344);
+    background-color: aliceblue;
     transform: translateY(-4px);
+}
+
+.bottom{
+    min-height: 100vh;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 120px 60px;
+}
+.bottom-left{
+    flex: 1;
+}
+.bottom-right{
+    flex: 1;
+}
+.placeholder{
+    background-color: #111827;
+    width: 100%;
+    height: 100%;
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+form label{
+    color: #111827;
+}
+form input{
+    padding: 12px;
+    border-radius: 5px;
+    border: #6b7280;
+}
+form input:focus{
+    outline: none;
+    border-color: rgba(0, 100, 0, 0.303);
+    box-shadow: 0 0 0 2px rgba(3, 3, 37, 0.303);
+}
+.form-btn{
+    margin-top: 30px;
+    padding: 12px;
+    border-radius: 5px;
+    border: #6b7280;
+    background-color: #111827;
+    color: #60a5fa;
+    font-size: 18px;
+    font-weight: 500;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+.form-btn:hover{
+    color: #c0d1e6;
+    background-color: #102765;
+}
+form{
+    margin-top: 40px;
+}
+form ul{
+    padding: 30px 0;
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+}
+form img{
+    margin: 0 10px;
+    width: 40px;
+    height: 40px;
+    border-radius:50px;
+}
+.footer{
+    text-align: center;
+    padding: 20px 0;
+    color: rgba(17, 24, 39, 0.5);
 }
