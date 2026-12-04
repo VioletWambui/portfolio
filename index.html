@@ -5,42 +5,99 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfolio</title>
     <link rel="stylesheet" href="style.css?v=2">
+    <link rel="icon" href="img/favicon.ico">
 </head>
-<link rel="icon" href="">
 <body>
-    <section class="hero">
-        <header>
-            <h2> Violet's Portfolio</h2>
-            <nav>
-                <ul>
-                    <li><a href= "#">HOME</a></li>
-                    <li><a href= "#">ABOUT</a></li>
-                    <li><a href= "#">PROJECT</a></li>
-                    <li><a href= "#">CONTACT</a></li>
-                </ul>
-            </nav>
-        </header>
+    <section class="modern-hero" id="home">
+
+    <header class="modern-header">
+        <a href="#home" class="logo">NL</a>
+
+        <nav class="modern-nav">
+            <a href="#home" class="active">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <div class="header-right">
+            <span class="language">EN</span>
+            <span class="theme-icon">☼</span>
+        </div>
+    </header>
+
+    <div class="hero-main">
 
         <div class="hero-content">
-            <div class="hero-text">
-                <h3>HELLO, I'M</h3>
-                <h1>Violet Wambui</h1>
-                <h2>Frontend Developer</h2>
-                <p>I build beautiful, responsive and user-friendly websites that turn ideas into digital experiences</p>
 
-                <div class="hero-btn">
-                    <a class="btn1" href="#">View Projects</a>
-                    <a class="btn2" href="#">Contact Me</a>
-                </div>
+            <p class="hero-label">// IT STUDENT & ASPIRING WEB DEVELOPER</p>
+
+            <h1>
+                Building<br>
+                Digital<br>
+                <span>Experiences</span><br>
+                That Matter
+            </h1>
+
+            <p class="hero-description">
+                I'm an Information Technology student passionate
+                about creating clean, responsive and user-friendly
+                websites while growing my skills in web development.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#projects" class="primary-btn">
+                    View Projects <span>→</span>
+                </a>
+
+                <a href="#contact" class="secondary-btn">
+                    Get in Touch
+                </a>
             </div>
 
-            <div class="hero-img">
-                <img src="img/card.jpg" alt="my profile photo">
-            </div>
         </div>
-    </section>
 
-    <section class="no-two">
+        <div class="code-card">
+
+            <div class="code-header">
+                <span class="dot red"></span>
+                <span class="dot yellow"></span>
+                <span class="dot green"></span>
+            </div>
+
+            <div class="code-content">
+                <p><span class="purple">const</span> developer = {</p>
+
+                <p class="indent">
+                    name: <span class="green-text">'Nana Lorde'</span>,
+                </p>
+
+                <p class="indent">
+                    skills: [
+                    <span class="green-text">'HTML'</span>,
+                    <span class="green-text">'CSS'</span>,
+                    <span class="green-text">'JavaScript'</span>
+                    ],
+                </p>
+
+                <p class="indent">
+                    learning: <span class="green-text">'Python'</span>,
+                </p>
+
+                <p class="indent">
+                    passion: <span class="green-text">'Web Development'</span>
+                </p>
+
+                <p>};</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <section class="no-two" id="about">
         <h2 class="info-h2">About me</h2>
         <div class="two">
             <div class="info">
@@ -52,21 +109,28 @@
             </div>
             <div class="lang">
                 <p class="p-lang1">
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit. Repudiandae, sapiente magnam, sed commodi atque laudantium fugiat unde illo, obcaecati dolorum optio quis quas deserunt.
+                    I'm an Information Technology student with an
+                    interest in frontend web development and
+                    software engineering. I enjoy turning ideas
+                    into functional and visually appealing websites.
                 </p>
-                <p class="p-lang2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur reiciendis iste temporibus quos fugiat unde doloremque voluptate aliquid!
+                <p class="p-lang2">
+                    I have been developing my skills in HTML and CSS,
+                    exploring JavaScript, and currently learning
+                    Python to expand my programming knowledge.
                 </p>
-                <p class="p-lang2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur reiciendis iste temporibus quos fugiat unde doloremque voluptate aliquid!
+                <p class="p-lang2">
+                    I'm passionate about continuous learning,
+                    problem-solving and creating digital experiences
+                    that are simple, accessible and user-friendly.
                 </p>
 
                 <div class="stack">
                         <span>HTML</span>
                         <span>CSS</span>
-                        <span>JAVASCRIPT</span>
-                        <span>PYTHON</span>
-                        <span>FastAPI</span>
-                        <span>FLASK</span>
-                        <span>UI / UX</span>
+                        <span>JAVASCRIPT (LEARNING)</span>
+                        <span>PYTHON (LEARNING)</span>
+                        <span>GIT</span>
                         <span>RESPONSIVE DESIGN</span>
                 </div>
             </div>
@@ -80,21 +144,21 @@
         </div>
     </section>
 
-    <section class="no-three">
+    <section class="no-three" id="projects">
         <h2>Projects</h2>
         <div class="card-container">
             <div class="cards">
                 <div class=" img">
-                    <img src="img/card.jpg" alt="image of project 1">
+                    <img src="img/portfolio.png" alt="image of project 1">
                 </div>
-                <h3>Projet 1</h3>
+                <h3>01 — Personal Portfolio Website</h3>
                 <p>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor harum, earum necessitatibus nesciunt a veritatis?
+                    A responsive personal portfolio website created to introduce myself, showcase my skills, and provide a way for people to contact me.
                 </p>
                 <button class="projects-btn">view project</button>
             </div>
 
-            <div class="cards">
+            <!-- <div class="cards">
                 <div class="img">
                     <img src="img/card.jpg" alt="image of project 1">
                 </div>
@@ -114,13 +178,25 @@
                     Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolor harum, earum necessitatibus nesciunt a veritatis?
                 </p>
                 <button class="projects-btn">view project</button>
-            </div>
+            </div> -->
         </div>
     </section>
 
-    <section class="bottom">
+    <section class="bottom" id="contact">
         <div class="bottom-left">
-            <div class="placeholder"></div>
+            <div class="bottom-left">
+                <h2>Let's Connect.</h2>
+
+                <p>
+                    I'm always interested in learning,
+                    collaborating and connecting with
+                    people in technology.
+                </p>
+                <p>Email: vayolety1.com</p>
+                <a href="mailto:vayolety1.com">
+                    Send me an email
+                </a>
+            </div>
         </div>
         <div class="bottom-right">
             <form>
@@ -128,7 +204,7 @@
                 <input type="text" id="name" placeholder="Enter Your Initials"><br>
 
                 <label for="number">Phone Number:</label>
-                <input type="contact" id="number" placeholder="Enter Phone Number">
+                <input type="tel" id="number" placeholder="Enter Phone Number">
 
                 <button type="submit" class="form-btn">Submit Form</button>
 
