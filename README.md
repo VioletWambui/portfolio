@@ -26,7 +26,7 @@ I built it to practise frontend web development and create an online space where
 
 - HTML5
 - CSS3
-- JavaScript (include this only if you used it in the project)
+- JavaScript 
 
 ## What I Learned
 
